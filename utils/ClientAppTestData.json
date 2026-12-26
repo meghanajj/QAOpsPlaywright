@@ -1,0 +1,14 @@
+[
+  {
+    "username": "anshika@gmail.com",
+    "password": "Iamking@000",
+    "date": "01", "month": "10", "cvv": "989",
+    "name": "King", "country": "ind", "countryName": "India"
+  },
+  {
+    "username": "meg@gmail.com",
+    "password": "Iamking@000",
+    "date": "02", "month": "11", "cvv": "123",
+    "name": "Queen", "country": "ger", "countryName": "Germany"
+  }
+]

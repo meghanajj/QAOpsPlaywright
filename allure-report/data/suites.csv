@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","5599","@api Banner is visible when 6 events are returned","","2026-12-25","passed","2026-12-25","","NetworkInterceptionAssignment1.spec.js","",""
+"","23768","@API login as yahoo user vis API","","2026-12-26","passed","2026-12-26","","NetworkInterceptionAssignment2.spec.js","",""
+"","5679","@API scurity testing by intercepting the network","","2026-12-26","passed","2026-12-26","","NetworkTest2.spec.js","",""
+"","5945","@API Network response interception","","2026-12-26","passed","2026-12-26","","NetworkTest.spec.js","",""
+"","6492","@API Banner is visible when 6 events are returned","","2026-12-26","passed","2026-12-26","","NetworkInterceptionAssignment1.spec.js","",""

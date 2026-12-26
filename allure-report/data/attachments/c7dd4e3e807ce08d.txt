@@ -1,0 +1,1 @@
+200 {"success":true,"token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjQ0MTQyLCJlbWFpbCI6Im1lZ2hhbmFqYWRhdjRAeWFob28uY29tIiwiaWF0IjoxNzk4MjE0NDgzLCJleHAiOjE3OTg4MTkyODN9.7G11e1miVW-NIC3dabAIVRcxOjklFu--cSscRfFF_5w","user":{"id":44142,"email":"meghanajadav4@yahoo.com"}}
