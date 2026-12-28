@@ -4,7 +4,7 @@ const { DashboardPage } = require('./DashboardPage');
 const { CartPage } = require('./CartPage');
 const { PaymentPage } = require('./PaymentPage');
 const { ThankyouPage } = require('./ThankyouPage');
-const { MyordersPage } = require('./MyOrdersPage');
+const { MyordersPage } = require('./MyordersPage');
 const { OrdersummaryPage } = require('./OrdersummaryPage');
 
 class POManager{
@@ -15,7 +15,7 @@ class POManager{
         this.cartPage = new CartPage(this.page);
         this.paymentPage = new PaymentPage(this.page);
         this.thankyouPage = new ThankyouPage(this.page);
-        this.myordersPage = new MyOrdersPage(this.page);
+        this.myordersPage = new MyordersPage(this.page);
         this.ordersummaryPage = new OrdersummaryPage(this.page)
     }
 
