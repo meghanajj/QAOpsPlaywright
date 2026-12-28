@@ -15,7 +15,7 @@ class POManager{
         this.cartPage = new CartPage(this.page);
         this.paymentPage = new PaymentPage(this.page);
         this.thankyouPage = new ThankyouPage(this.page);
-        this.myordersPage = new MyordersPage(this.page);
+        this.myordersPage = new MyOrdersPage(this.page);
         this.ordersummaryPage = new OrdersummaryPage(this.page)
     }
 
