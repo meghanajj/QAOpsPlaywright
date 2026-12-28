@@ -62,7 +62,6 @@ test('login scenario with valid credentials' , async ({page})=>
     }
 
     await page.locator(".email-container").waitFor();
-    await page.pause(); 
     await expect(page.locator(".col-text")).toHaveText(orderId);
     
 });

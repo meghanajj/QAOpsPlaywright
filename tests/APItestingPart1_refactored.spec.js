@@ -15,7 +15,6 @@ customtest('refactored API order details' , async ({page,createOrder})=>
     const orderIdCount = await orderIdRow.count();
     await page.locator("tbody tr").filter({hasText: createOrder.orderId}).getByRole("button",{name: "view"}).click();
     await page.locator(".email-container").waitFor();
-    await page.pause(); 
     await expect(page.locator(".col-text")).toHaveText(createOrder.orderId);
     
 });
