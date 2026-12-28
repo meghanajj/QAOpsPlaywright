@@ -22,7 +22,9 @@ export default defineConfig(
     If you're already using other reporters, add them to this array.
     */
     reporter: [
-      ["html", { open: "never" }],
+      ["list"],                                   // prints results and errors in the CI log
+      ["html", { open: "never" }],                // must come before the Azure reporter
+      ["allure-playwright"],                      // optional: keep Allure results
       ["@azure/playwright/reporter"],
     ],
   }
